@@ -8,7 +8,7 @@ import (
 	"github.com/actionplatform-playground/web-go-gin/internal/services"
 )
 
-const Version = "0.0.0"
+const Version = "0.1.0"
 
 const APIV1Prefix = "/api/v1"
 
